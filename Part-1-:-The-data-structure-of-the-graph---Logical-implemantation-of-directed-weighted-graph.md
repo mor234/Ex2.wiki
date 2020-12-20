@@ -37,7 +37,7 @@ the following methods has different time comlexity:
 - removeNode(int key): o(n), |V|=n, as all the edges should be removed
 
 **DWGraph_Algo:**
-This class representing an Undirected (positive) Weighted Graph Theory algorithms using a WGraph_DS variable.   
+This class representing an directed (positive) Weighted Graph Theory algorithms using a S_DWGraph variable.   
 The class include the following algorithms:
 - clone(): deep copy of the graph
 - init(graph): shallow copy to initialize the WGraph_DS variable
