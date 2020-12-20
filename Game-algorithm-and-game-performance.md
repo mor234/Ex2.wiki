@@ -3,6 +3,6 @@
 
 
 ## The game performance
-[[/images/grades.png|ALT TEXT]]
+[[images/grades.png]]
 
 
