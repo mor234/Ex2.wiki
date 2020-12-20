@@ -11,6 +11,9 @@ This part contains the following files:
 - CL_Agent.java : represntation of an agent in the game
 - CL_Pokemon.java : represntation of a pokemon in the game
 - Arena.java : This class represents a multi Agents Arena which move on a graph and grabs Pokemons. allows opertion on pokemon and agents, such as:
+  * converting the Json information about pokemons and agentsto lists of classes CL_Agent and CL_Pokemon,
+  * return which edge pokemon is on according to it's location.
+  * convert the world of the graph to the places each component is on the frame and so on.  
 - GameAlgo.java : contains the algorithms-  how to move the agents.
 - GameInfo.java : simple class contains the information on the game resived as a Json String.
 - Id_Level.java : contains the 2 variable eccepted from the user' the level' and the user Id.
