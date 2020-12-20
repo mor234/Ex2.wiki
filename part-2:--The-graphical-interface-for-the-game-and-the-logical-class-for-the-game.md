@@ -16,8 +16,8 @@ This part contains the following files:
   * convert the world of the graph to the places each component is on the frame and so on.  
 - GameAlgo.java : contains the algorithms-  how to move the agents.
 - GameInfo.java : simple class contains the information on the game resived as a Json String.
-- Id_Level.java : contains the 2 variable eccepted from the user' the level' and the user Id.
-- Ex2.java : the controler. connect between the graphical interfaces and the logical algorithems. accept the information from the user and run the game.
+- Id_Level.java : contains the 2 variable eccepted from the use- the level and the user id.
+- Ex2.java : the controler. Connect between the graphical interfaces and the logical algorithems. Accept the information from the user and run the game.
 
 
 
