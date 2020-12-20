@@ -1,5 +1,4 @@
-##Part 1- api: The data structure of the graph: Logical implemantation of directed weighted graph
-This part contanis the following files:
+This part contains the following files:
 ### Interfaces:
 - directed_weighted_graph.java
 - dw_graph_algorithms.java
