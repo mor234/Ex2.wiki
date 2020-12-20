@@ -21,6 +21,7 @@ This part contains the following files:
 
 
 
-
+####The start panel:
+![](https://github.com/mor234/Ex2/blob/main/images/startPage.png)
 
 
