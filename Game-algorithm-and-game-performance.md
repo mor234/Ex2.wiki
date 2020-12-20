@@ -3,7 +3,6 @@
 
 
 ## The game performance
-[[images/grades.png]]
-![alt text](images/level%2019.png)
+![](https://github.com/mor234/Ex2/blob/main/images/grades.png)
 
 
