@@ -3,4 +3,4 @@
 
 
 ## The game performance
-![](![alt text](images/grade.png))
+![](![alt text](images/grades.png))
