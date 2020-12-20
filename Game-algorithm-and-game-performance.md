@@ -1,3 +1,6 @@
+**Goal of the game**: To score as many points as possible
+(By eating Pokemon) with performing as few Move actions as possible. 
+ 
 ## The algorithm:
 Before starting the game put the agents in the position of the Pokemon.  
 If there are more agents than Pokemon, put the remaining agents at the first point in the graph.  
