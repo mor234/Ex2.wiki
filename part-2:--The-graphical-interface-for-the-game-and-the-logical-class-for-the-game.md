@@ -1,0 +1,23 @@
+This part contains the following files:
+# JPanel and JFrame classes:
+- StartPanel.java : extend JPanel and implements ActionListener, a gui start screen to enter user id and level number.
+- MyFrame.java : extends JFrame, a gui that show the course of the game.
+# location in frame- used to calculate how to draw the grap, agents and pokemons to the screen.
+- Point3D.java
+- Range.java
+- Range2D.java
+- Range2Range.java
+# logical class for the game
+- CL_Agent.java : represntation of an agent in the game
+- CL_Pokemon.java : represntation of a pokemon in the game
+- Arena.java : This class represents a multi Agents Arena which move on a graph and grabs Pokemons. allows opertion on pokemon and agents, such as:
+- GameAlgo.java : contains the algorithms-  how to move the agents.
+- GameInfo.java : simple class contains the information on the game resived as a Json String.
+- Id_Level.java : contains the 2 variable eccepted from the user' the level' and the user Id.
+-Ex2.java : the controler. connect between the graphical interfaces and the logical algorithems. accept the information from the user and run the game.
+
+
+
+
+
+
